@@ -1,4 +1,4 @@
-# 🔄 Utviklingsprosess og sprintlogg
+#  Utviklingsprosess og sprintlogg
 
 ## Designsprint
 
