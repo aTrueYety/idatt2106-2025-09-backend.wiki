@@ -13,7 +13,7 @@ Denne siden gir deg en oversikt over dokumentasjonsstrukturen og innholdet i pro
 - [Vedlegg og sluttrapport](Vedlegg-og-sluttrapport.md)
 
 ##  Om prosjektet
-Dette prosjektet er utviklet av Scrum-teamet som en del av [kurskode/fagnavn]. Applikasjonen løser [kort beskrivelse av problemet eller funksjonen].
+Dette prosjektet er utviklet av Scrum-teamet som en del av IDATT2106 Systemutvikling 2 med smidig prosjekt.
 
 ##  Wiki-struktur
 ![Wiki-struktur](./images/wiki-structure.png)
