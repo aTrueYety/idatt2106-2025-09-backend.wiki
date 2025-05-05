@@ -15,4 +15,5 @@ bruke. Dette skal dokumenteres.
 
 - All kode skal lagres på skolens Gitlab (https://gitlab.idi.ntnu.no/) – hvert scrum team oppretter et eget Gitlab-prosjekt på følgende format: idatt2106_2025_teamnr (små bokstaver, all tall mindre enn 10 skal 0-
 paddes, altså “06”, ikke “6”). Faglærer Surya Kathayat, Grethe Sandstrak og Muhammad Ali Norozi skal gis Reporter-tilgang til gitlab-prosjektet. Inkluder teamnr og fullt navn på alle teammedlemmer på WIKI-landingsside.
+
 **Siste krav ble fjernet grunnet problemer i Gitlab ** 
