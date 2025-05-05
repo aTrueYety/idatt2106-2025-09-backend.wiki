@@ -17,3 +17,5 @@ bruke. Dette skal dokumenteres.
 paddes, altså “06”, ikke “6”). Faglærer Surya Kathayat, Grethe Sandstrak og Muhammad Ali Norozi skal gis Reporter-tilgang til gitlab-prosjektet. Inkluder teamnr og fullt navn på alle teammedlemmer på WIKI-landingsside.
 
 **Siste krav ble fjernet grunnet problemer i Gitlab** 
+
+### Funksjonelle krav
