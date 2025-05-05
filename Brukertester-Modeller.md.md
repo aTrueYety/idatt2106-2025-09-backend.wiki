@@ -1,1 +1,1 @@
-[Figma prototype](Figma Prototype)
+[Figma prototype](Figma Prototype.md)
