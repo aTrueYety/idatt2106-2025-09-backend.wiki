@@ -15,11 +15,10 @@ Systemet følger en klassisk lagdelt arkitektur med følgende lag:
 > Sett inn diagram som viser systemets komponenter og samhandling (f.eks. PlantUML eller draw.io).
 
 ## Kommunikasjon
-- Mellom frontend (Vue/React) og backend (REST-API)
+- Mellom frontend (React) og backend (REST-API)
 - Mellom backend og database (MySQL eller H2 via JDBC)
 
 ## Andre komponenter
 - Bildehåndtering
-- WebSocket (hvis brukt)
+- WebSocket 
 - Meldingssystem
-- Vipps-integrasjon
