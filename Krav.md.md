@@ -19,3 +19,15 @@ paddes, altså “06”, ikke “6”). Faglærer Surya Kathayat, Grethe Sandstr
 **Siste krav ble fjernet grunnet problemer i Gitlab** 
 
 ### Funksjonelle krav
+
+- Bruk av byggesystemer som kjører tester og gjør det enkelt å kjøre systemene.
+
+- Serversiden skal være et REST-snitt og bruk av Spring Boot er påkrevd.
+
+- Klienten skal være web-basert og en SPA (Single Page Application). Annet
+rammeverk enn Vue kan benyttes, så lenge alle i gruppa er enige om
+avgjørelsen.
+- Continious Integration(CI) med testrapporter i Gitlab. Continious Delivery –
+CD er frivillig.
+- Persistens i vanlig SQL-base. En kan velge å jobbe mot MySQL-base på
+NTNUs servere, eller ha base lokalt. 
