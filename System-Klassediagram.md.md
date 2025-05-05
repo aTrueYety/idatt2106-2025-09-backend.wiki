@@ -1,14 +1,12 @@
-# 🧩 Klassediagram
+#  Klassediagram
 
 Denne siden dokumenterer klassediagrammene for systemet, og forklarer hvordan de ulike klassene henger sammen.
 
-## 📌 Hva er et klassediagram?
 
-Et klassediagram er en grafisk fremstilling av klasser, deres attributter, metoder og relasjoner. Det er en sentral del av UML (Unified Modeling Language) og gir oversikt over strukturen i objektorienterte systemer.
 
 ---
 
-## 🧱 Struktur i vårt prosjekt
+##  Struktur i vårt prosjekt
 
 Systemet er basert på lagdelt arkitektur med klasser fordelt i:
 
@@ -20,30 +18,19 @@ Systemet er basert på lagdelt arkitektur med klasser fordelt i:
 
 ---
 
-## 📷 Diagram
+## Diagram
 
-> Sett inn UML-klassediagram her (eksportert fra IntelliJ, draw.io eller PlantUML).
+> todo - Sett inn UML-klassediagram her (eksportert fra IntelliJ, draw.io eller PlantUML).
 
-Eksempel:
 
 ```
-+-------------------+       1       *       +-------------------+
-|      User         |---------------------->|       Item        |
-+-------------------+                       +-------------------+
-| - id: Long        |                       | - id: Long        |
-| - email: String   |                       | - title: String   |
-| - favorites: List |                       | - seller: User    |
-+-------------------+                       +-------------------+
-```
+
 
 ---
 
-## 🔄 Relasjoner
+##  Relasjoner
 
-- En `User` kan ha mange `Items` (én-til-mange)
-- En `Item` kan ha mange bilder (`ItemImage`)
-- En `User` kan favorisere mange `Items` (mange-til-mange)
-- En `Message` er koblet til både sender, mottaker og `Item`
+-todo sett in ER diagrammet
 
 ---
 
