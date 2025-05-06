@@ -1,5 +1,5 @@
 * [Home](Home)
-* **[Brukertester og modeller](Brukertester Modeller.md)**  
+* **[Brukertester og modeller](Brukertester-Modeller)**  
   * [Oversikt](Brukertester-Modeller)  
   * [Figma Prototype](Figma-Prototype)  
   * [Kartside](Kartsiden)  
