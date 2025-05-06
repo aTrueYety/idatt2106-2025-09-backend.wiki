@@ -6,7 +6,9 @@ Denne siden beskriver databasemodellen for applikasjonen. Den viser hvordan info
 
 Diagrammet nedenfor gir en visuell oversikt over tabellenes relasjoner. For best lesbarhet anbefales det å åpne bildet i full størrelse.
 
-![ER-diagram](../media/ER-2.svg)
+
+![ER-2](https://github.com/user-attachments/assets/4bd62959-ce40-44c2-99d8-e930d03e32c1)
+
 
 ## Tabeller og struktur
 
