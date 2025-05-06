@@ -8,7 +8,7 @@ Denne siden dokumenterer API- og WebSocket-tjenestene som systemet eksponerer.
 
 Alle REST-endepunkter følger RESTful-prinsipper og er dokumentert via Swagger (Springdoc OpenAPI).
 
-Swagger UI: `http://localhost:8080/swagger-ui.html#`  
+Swagger UI: `http://localhost:8080/swagger-ui.html`  
 OpenAPI JSON: `http://localhost:8080/v3/api-docs`
 
 ### API-hovedområder:
