@@ -100,7 +100,7 @@ mvn verify
 
 ---
 
-## 🔄 TODO / Mangler
+## TODO / Mangler
 
 - [ ] Tester for flere controllere og mapper-klasser
 - [ ] E2E-profil i bruk (definert som `test-e2e` men ikke aktivert)
