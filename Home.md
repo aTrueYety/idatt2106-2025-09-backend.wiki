@@ -14,4 +14,4 @@ Denne siden gir deg en oversikt over dokumentasjonsstrukturen og innholdet i pro
 Dette prosjektet er utviklet av Scrum-teamet som en del av IDATT2106 Systemutvikling 2 med smidig prosjekt.
 
 ##  Wiki-struktur
-![Wiki-struktur](./images/wiki-structure.png)
+![image](https://github.com/user-attachments/assets/72b94090-3ee4-40ab-8b39-19130eee0501)
