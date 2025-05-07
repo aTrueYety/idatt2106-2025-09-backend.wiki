@@ -9,8 +9,6 @@ Denne siden gir deg en oversikt over dokumentasjonsstrukturen og innholdet i pro
 - [Brukertester](Brukertester)
 - [Systemdokumentasjon](System.md)
 - [Bærekraftanalyse](Baerekraftanalyse.md)
-- [Prosess og sprintlogg - tbd](Prosess.md)
-- [Vedlegg og sluttrapport -tbd](Vedlegg-og-sluttrapport.md)
 
 ##  Om prosjektet
 Dette prosjektet er utviklet av Scrum-teamet som en del av IDATT2106 Systemutvikling 2 med smidig prosjekt.
