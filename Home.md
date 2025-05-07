@@ -6,7 +6,7 @@ Denne siden gir deg en oversikt over dokumentasjonsstrukturen og innholdet i pro
 
 ##  Oversikt
 - [Krav](Krav.md)
-- [Brukertester og modeller](Brukertester-Modeller)
+- [Brukertester](Brukertester)
 - [Systemdokumentasjon](System.md)
 - [Bærekraftanalyse](Baerekraftanalyse.md)
 - [Prosess og sprintlogg - tbd](Prosess.md)
