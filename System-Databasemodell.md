@@ -1,6 +1,6 @@
 # Databasemodell
 
-Denne siden beskriver databasemodellen for applikasjonen. Den viser hvordan informasjon om brukere, husholdninger, matvarer, ekstra beboere, hendelser og kartobjekter er strukturert og koblet sammen i relasjonelle tabeller.
+Denne siden beskriver databasemodellen for applikasjonen. Den viser hvordan informasjon om brukere, husholdninger, matvarer, ekstra beboere, hendelser og kartobjekter mm. er strukturert og koblet sammen i relasjonelle tabeller.
 
 ## ER-diagram
 

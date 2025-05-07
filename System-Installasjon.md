@@ -1,6 +1,6 @@
 # Installasjon
 
-Denne siden forklarer hvordan man setter opp og kjører backend-prosjektet lokalt. Frontend og Flyway-delen er foreløpig merket som TODO.
+Denne siden forklarer hvordan man setter opp og kjører prosjektet lokalt.
 
 ## Backend
 
@@ -10,15 +10,21 @@ Følgende må være installert på maskinen:
 - Java 21
 - Maven 3.8+
 - MySQL 8+ (ekstern database benyttes i praksis)
-- Git
-
 
 ### Konfigurasjon
 
 Opprett en `.env`-fil i rotmappen med følgende innhold:
 
 ```env
- -todo
+DATABASE_URL=
+DATABASE_USER=
+DATABASE_PASSWORD=
+SPRING_DATABASE_DRIVER=
+
+GMAIL_HOST=
+GMAIL_PORT=
+GMAIL_USER=
+GMAIL_PASSWORD=
 ```
 
 ### Bygging og kjøring
@@ -32,15 +38,30 @@ mvn spring-boot:run
 
 Backend kjører som standard på `http://localhost:8080`.
 
-### Swagger
-
-Swagger UI er aktivert lokalt og tilgjengelig på:  
-`http://localhost:8080/swagger-ui/index.html`
-
 ## Frontend
 
-**TODO:** Legg til installasjons- og oppstartsinstruksjoner for frontend når dette er klart.
+### Forutsetninger
 
-## Flyway
+Følgende må være installert på maskinen:
+- Node.js 18+
+- npm 9+
 
-**TODO:** Flyway migrasjoner er aktivert, men mer dokumentasjon vil bli lagt til her.
+### Konfigurasjon
+
+Opprett en `.env`-fil i rotmappen med følgende innhold:
+
+```env
+NEXTAUTH_URL=
+NEXTAUTH_SECRET=
+```
+
+### Bygging og kjøring
+
+Kjør følgende kommandoer for å bygge og starte backend-applikasjonen:
+
+```bash
+npm install
+npm run build
+```
+
+Frontend kjører som standard på `http://localhost:3000`.
