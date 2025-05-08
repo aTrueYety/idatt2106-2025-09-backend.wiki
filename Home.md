@@ -5,7 +5,7 @@ Velkommen til vår wiki for Krisefiksere.
 Denne siden gir deg en oversikt over dokumentasjonsstrukturen og innholdet i prosjektet. Wikien er delt inn i følgende hoveddeler:
 
 ##  Oversikt
-- [Krav](Krav.md)
+- [Krav](Krav)
 - [Brukertester](Brukertester)
 - [Systemdokumentasjon](System)
 - [Bærekraftanalyse](Bærekraftanalyse)
