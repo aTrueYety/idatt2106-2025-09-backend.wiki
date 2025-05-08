@@ -8,7 +8,7 @@ Denne siden gir deg en oversikt over dokumentasjonsstrukturen og innholdet i pro
 - [Krav](Krav.md)
 - [Brukertester](Brukertester)
 - [Systemdokumentasjon](System)
-- [Bærekraftanalyse](Baerekraftanalyse.md)
+- [Bærekraftanalyse](Bærekraftanalyse)
 
 ##  Om prosjektet
 Dette prosjektet er utviklet av Scrum-teamet som en del av IDATT2106 Systemutvikling 2 med smidig prosjekt.
