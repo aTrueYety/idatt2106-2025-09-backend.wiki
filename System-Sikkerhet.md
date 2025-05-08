@@ -64,7 +64,7 @@ Reset-lenken inneholder en UUID-basert nøkkel, lagret midlertidig i `password_r
 
 ## Inputvalidering
 
-Alle eksterne forespørsler valideres eksplisitt via `Validate`-verktøysklasse:
+Alle eksterne forespørsler valideres eksplisitt via `Validate`-verktøysklasse: 
 - Ikke-null
 - Ikke-tom streng
 - Regex-sjekk for e-post
