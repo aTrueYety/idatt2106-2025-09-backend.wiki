@@ -7,7 +7,7 @@ Denne siden gir deg en oversikt over dokumentasjonsstrukturen og innholdet i pro
 ##  Oversikt
 - [Krav](Krav.md)
 - [Brukertester](Brukertester)
-- [Systemdokumentasjon](System.md)
+- [Systemdokumentasjon](System)
 - [Bærekraftanalyse](Baerekraftanalyse.md)
 
 ##  Om prosjektet
