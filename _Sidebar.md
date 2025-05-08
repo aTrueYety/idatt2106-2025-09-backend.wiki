@@ -12,3 +12,4 @@
   * [Installasjon](System-Installasjon)
   * [CI og Testing](System-CI-og-Testing)
   * [Sikkerhet](System-Sikkerhet)
+* **[Bærekraftsanalyse](Bærekraftsanalyse)**  
