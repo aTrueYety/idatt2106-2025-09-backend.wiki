@@ -74,7 +74,7 @@ Payload-format:
 
 ---
 
-## 📅 Hendelser (Events)
+##  Hendelser (Events)
 
 - Hendelser knyttet til kart eller nødsituasjoner sendes på: `/topic/events`
 - Format som `WebSocketEvent<EventRequest|EventResponse>`
