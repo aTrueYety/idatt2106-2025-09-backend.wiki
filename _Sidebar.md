@@ -5,8 +5,8 @@
   * [Brukertest 1](Brukertest-1) 
 * **[System](System)**  
   * [Arkitektur](Systemarkitektur)
-  * [Prosjektstruktur](System-Prosjektstruktur)
-  * [Klassediagram](System-Klassediagram)
+  * [Prosjektstruktur](Prosjektstruktur)
+  * [Klassediagram](Klassediagram)
   * [Servertjenester](Servertjenester)
   * [Databasemodell](Databasemodell)
   * [Kildekode](Kildekode)
