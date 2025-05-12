@@ -8,7 +8,7 @@ Denne siden dokumenterer API- og WebSocket-tjenestene som systemet eksponerer.
 
 Alle REST-endepunkter følger RESTful-prinsipper og er dokumentert via Swagger (Springdoc OpenAPI).
 
-Swagger UI: `http://localhost:8080/swagger-ui.html`  
+Swagger UI: `http://localhost:8080/swagger-ui/index.html`  
 OpenAPI JSON: `http://localhost:8080/v3/api-docs`
 
 ### API-hovedområder:
@@ -18,7 +18,7 @@ OpenAPI JSON: `http://localhost:8080/v3/api-docs`
 - **Nødgrupper og hendelser**: `/api/emergency-groups/*`, `/api/events/*`
 - **Brukere og posisjonsdeling**: `/api/user/*`, `/api/location/*`
 - **Matsystem**: `/api/food/*`, `/api/shared-food/*`, `/api/food-types/*`, `/api/kits/*`
-- **Ekstra innbyggere**: `/api/extra-residents/*`, `/api/extra-resident-types/*`
+- **Ekstra husholdningsmedlemmer**: `/api/extra-residents/*`, `/api/extra-resident-types/*`
 - **Informasjonssider**: `/api/info-page/*`
 
 ---
@@ -34,7 +34,7 @@ OpenAPI JSON: `http://localhost:8080/v3/api-docs`
 
 ##  WebSocket-tjenester
 
-Systemet bruker WebSocket (STOMP over SockJS) for sanntidstjenester:
+Systemet bruker WebSocket (STOMP med SockJS fallback) for sanntidstjenester:
 
 ### Konfigurasjon
 
@@ -46,6 +46,10 @@ Systemet bruker WebSocket (STOMP over SockJS) for sanntidstjenester:
 
 - JWT-token sendes som query-param: `/ws?token=<jwt>`
 - Token valideres i `WebSocketAuthHandshakeInterceptor`
+
+Sekvensdiagram av ws oppkobling mot posisjonsdelingsendepunktet:
+
+![sekvensdiagram-ws-oppkobling](https://github.com/user-attachments/assets/ff6699bf-9923-4bec-bf4d-9b4cdb6ed25b)
 
 ---
 
@@ -99,10 +103,16 @@ Payload-format:
 ##  Meldingsflyt
 
 ```plaintext
-Klient  ── (send) ──>  /app/position/send
+Klient  ── (send REST) ──>  /api/location/update
                      Backend validerer + prosesserer
-Backend ── (send) ──>  /topic/location/{householdId}
+Backend ── ( send WS ) ──>  /topic/location/{householdId}
 ```
+
+Sekvensdiagram:
+
+![sekvensdiagram-ws-meldingsflyt](https://github.com/user-attachments/assets/e3ef2f2d-570f-443f-accc-6e66e6313aab)
+
+
 
 ---
 
