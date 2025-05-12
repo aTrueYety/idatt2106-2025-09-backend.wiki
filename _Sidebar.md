@@ -1,7 +1,7 @@
 * [Home](Home)
 * **[Krav](Krav)**  
 * **[Brukertester og modeller](Brukertester-Modeller)**  
-  * [Figma Prototype](Figma-Prototype) 
+  * [Prototype](Figma-Prototype) 
   * [Brukertest 1](Brukertest-1) 
 * **[System](System)**  
   * [Arkitektur](System-Arkitektur)
