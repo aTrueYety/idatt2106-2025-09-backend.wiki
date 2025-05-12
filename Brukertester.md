@@ -88,3 +88,57 @@ Denne modellen inkluderte alle av sprint 2 sine User-stories som var test verdig
 | Hva syns dere om det visuelle designet på sidene? Hva syns dere om fargene? Noe å forbedre? | Fargene er gode.                                                                                      |
 | Hva syns du om navigeringen? Noe å forbedre (er det intuitivt)?                             | Fungerte bra.                                                                                         |
 | Har dere noen andre kommentarer?                                                           | Gjør detaljert beredskapsgrad mer tilgjengelig.                                                       |
+
+
+# Brukertest 08.05.2025
+
+> Det er viktig å påpeke at PO ikke har sett produktet siden test av wireframes. :contentReference[oaicite:0]{index=0}:contentReference[oaicite:1]{index=1}
+
+**Tester:** Marius Fredriksen  
+**Hovedobservatør:** Erik Hoff  
+**Referent:** Nikolai Tandberg  
+
+**Mål:** Evaluere prototype
+
+## Oppgaver
+
+| Prioritet | Oppgave                                                                                  | Kriterium for suksess                                                                                   | Resultat                                                                                                   |
+|-----------|------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------|
+| 1         | Bruker skal kunne opprette egen bruker                                                  | Brukeren skal intuitivt kunne opprette egen bruker                                                       | Godkjent                                                                                                   |
+| 2         | Bruker skal kunne opprette egen husstand og invitere et medlem til sin husstand         | Brukeren skal intuitivt finne knappen for å opprette husstand og deretter invitere en annen bruker       | Godkjent                                                                                                   |
+| 3         | Bruker skal se info om ulike typer hendelser                                            | Brukeren skal intuitivt finne siden for informasjon om ulike typer hendelser                             | Ikke godkjent – lite intuitiv navngivning                                                                  |
+| 4         | Bruker skal kunne opprette beredskapsgruppe og invitere en annen bruker                 | Brukeren skal intuitivt opprette beredskapsgruppe og sende invitasjon                                    | Godkjent                                                                                                   |
+| 5         | Bruker skal kunne se delt beredskapslager og dele matobjekt til sin beredskapsgruppe    | Testobjekt navigerer til eget beredskapslager og deler mat intuitivt                                     | Delvis godkjent – vanskelig å finne «Legg til matvare»-knapp, lite intuitivt                              |
+| 6         | Bruker skal kunne finne egen husholdnings beredskapsgrad                               | Brukeren navigerer til husholdningsside og finner beredskapsgrad                                         | Godkjent                                                                                                   |
+| 7         | Bruker skal simulere glemt passord, bytte passord og logge inn med nytt passord         | Flyten skal gjennomføres uten problemer                                                                  | Godkjent                                                                                                   |
+| 8         | Bruker skal kunne se sitt eget hjem i kart                                              | Testobjektet skal finne eget hjem i kart                                                                 | Godkjent                                                                                                   |
+| 9         | Bruker skal kunne se posisjon til et medlem i husstanden som har delt posisjon          | Testobjektet skal finne posisjonen til et husstandsmedlem som har delt posisjon                          | Godkjent                                                                                                   |
+| 10        | Bruker skal kunne finne nærmeste møteplass                                              | Testobjektet skal finne adressen til nærmeste møteplass                                                  | Godkjent                                                                                                   |
+| 11        | Bruker logger inn som superadmin og inviterer en ny admin                               | Testobjektet får tildelt superadmin-legitimasjon, logger inn og inviterer ny admin                       | Godkjent                                                                                                   |
+
+## Spørsmål til PO
+
+- **Hva synes dere om det visuelle designet på sidene? Har dere kommentarer til farger eller forbedringer?**  
+  Greit, passende til tema. :contentReference[oaicite:2]{index=2}:contentReference[oaicite:3]{index=3}
+
+- **Hva synes dere om navigeringen? Er den intuitiv, og er det noe som kan forbedres?**  
+  Fungerer bra stort sett. Rask læring, fungerer godt. :contentReference[oaicite:4]{index=4}:contentReference[oaicite:5]{index=5}
+
+- **Har dere noen andre kommentarer?**  
+  Ingen ytterligere kommentarer. :contentReference[oaicite:6]{index=6}:contentReference[oaicite:7]{index=7}
+
+## Konklusjon fra brukertest
+
+- **Husholdning:**  
+  «Inviter en husstand»-knappen bør plasseres et annet sted for bedre synlighet.
+
+- **Beredskapslager:**  
+  «Legg til matvare»-knappen var utenfor skjermen – lite intuitivt.
+
+- **Kart:**  
+  Symbol for person i husstanden bør være mer tydelig enn «AA», og det bør brukes fargeforskjeller.
+
+- **Admin/kart:**  
+  Kartet bør være større når man skal velge posisjon.
+
+
