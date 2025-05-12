@@ -1,6 +1,6 @@
 # Kildekode
 
-Denne siden dokumenterer kildekoden for systemet og beskriver hvordan prosjektet er strukturert i henhold til god praksis og kravene i prosjektet. Backend koden er skrevet i Java og følger Google Checkstyle og Javadoc-konvensjoner. Alle tjenester er implementert med REST og WebSocket. Frontend er skrevet i React og Next.js.
+Denne siden dokumenterer kildekoden for systemet og beskriver hvordan prosjektet er strukturert i henhold til god praksis og kravene i prosjektet. Backend koden er skrevet i Java og følger Google Checkstyle og Javadoc-konvensjoner. Alle tjenester er implementert med REST og WebSocket. Frontend er skrevet i React med Next.js.
 
 ---
 
@@ -62,18 +62,15 @@ Backend følger teststruktur i `src/test/java`
 Frontend er ikke inkludert i dette repoet. Følgende struktur forventes:
 
 - `actions` - API-kall
-- `app` - Sider og sidestyling
-- `components` – Gjenbrukbare komponenter og styling
+- `app` - Sider
+- `components` – Gjenbrukbare komponenter
 - `types` – Type-definisjoner
 - `util` – Hjelpefunksjoner
 
 
-## Sikkerhet
-* NextAuth.js* brukes for autentisering og autorisering. JWT-token lagres i `localStorage` og sendes med hver forespørsel.
+## Kodekonvensjoner
 
-## Kodekonensjoner
-
-- **ESLint** og **Prettier** for linting og formatering.
+- **ESLint** og **Prettier** for linting og automatisk formatering.
 - **TypeScript** for type-sjekking og bedre utvikleropplevelse.
 
 ## Oppsummering
