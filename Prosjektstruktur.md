@@ -19,18 +19,61 @@ todo - legg til bilde av mapper
 
 ---
 
-## Frontend (React)
+## Frontend
 
-todo - legg til bilde av frontend
+### Mappestruktur
 
----
+```
+.
+├── cypress
+│   ├── e2e
+├── public
+└── src
+    ├── actions
+    ├── app
+    ├── components
+    │   └── ui
+    │       └── form
+    ├── types
+    └── util
+```
 
-## Testing
+Mappestrukturen inneholder et par sentrale mapper:
 
-todo -- legg til bilde at testing
+| Filsti                 | Beskrivelse                    |
+|------------------------|--------------------------------|
+| cypress/e2e            | Ende-til-ende tester           |
+| src                    | kildekode                      |
+| src/actions            | Alle API-kall                  |
+| src/app                | Sider                          |
+| src/components         | Gjenbrukbare react-komponenter |
+| src/components/ui      | UI-komponenter                 |
+| src/components/ui/form | Form-komponenter               |
+| src/types              | Typedeklarasjoner              |
+| src/util               | Diverse hjelpefunksjoner       |
 
----
 
-## Konvensjoner og strukturvalg
+### Rammeverk
+Frontenden bruker diverse rammeverk:
+- **[React](https://react.dev/)**: Komponentorientert Javascript frontendrammeverk.
+- **[Next.js](https://nextjs.org/)**: Fullstack react metarammeverk med støtte for blant annet SSR og HTML-streaming.
+- **[Tailwindcss](https://tailwindcss.com/)**: CSS-rammeverk for å skrive CSS-klassenavn direkte i react-kode.
+
+### Biblioteker
+I tillegg til rammeverkene brukes det mange biblioteker. De mest sentrale inkluderer:
+- **[TanStack Query](https://tanstack.com/query/latest)**: Tilstandshåndteringsbibliotek for henting og mutering av data fra backend.
+- **[TanStack Form](https://tanstack.com/form/latest)**: Tilstandshåndteringsbibliotek for html skjemaer.
+- **[Zod](https://zod.dev/)**: html skjemavalideringsbibliotek.
+- **[Radix](https://www.radix-ui.com/primitives)**: Ustilte React UI komponenter.
+- **[Next-auth](https://next-auth.js.org/)**: Autentisering.
+- **[Stompjs](https://github.com/stomp-js/stompjs)**: Websocket tilkoblinger.
+- **[React-map-gl](https://visgl.github.io/react-map-gl/)**: Kartvisning.
+
+Alle biblioteker brukt ligger definert i [package.json](https://github.com/nikolaitandberg/idatt2106-2025-09-frontend/blob/dev/package.json).
+
+### Eksterne programmer
+For å kunne kjøre og bygge prosjektet kreves det også noen eksterne programmer:
+- **[Node.js](https://nodejs.org/en)**: Kjøre frontend-serveren.
+- **[Npm](https://www.npmjs.com/)**: Installere nødvendige pakker og kjøre frontend-serveren.
 
 
