@@ -92,7 +92,7 @@ Denne modellen inkluderte alle av sprint 2 sine User-stories som var test verdig
 
 # Brukertest 08.05.2025
 
-> Det er viktig å påpeke at PO ikke har sett produktet siden test av wireframes. :contentReference[oaicite:0]{index=0}:contentReference[oaicite:1]{index=1}
+> Det er viktig å påpeke at PO ikke har sett produktet siden test av wireframes.
 
 **Tester:** Marius Fredriksen  
 **Hovedobservatør:** Erik Hoff  
