@@ -4,4 +4,5 @@ Denne delen samler gjennomførte brukertester og modeller.
 
 ## Undersider
 
-- [Arkitektur](System-Arkitektur)
+- [Wireframe](Wireframe)
+- [Brukertest 1](Brukertest 1)
