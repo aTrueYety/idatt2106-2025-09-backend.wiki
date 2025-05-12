@@ -4,12 +4,12 @@ Denne delen samler den tekniske dokumentasjonen for systemet.
 
 ## Undersider
 
-- [Arkitektur](System-Arkitektur)
-- [Prosjektstruktur](System-Prosjektstruktur)
-- [Klassediagram](System-Klassediagram)
-- [Servertjenester](System-Servertjenester)
-- [Databasemodell](System-Databasemodell)
-- [Kildekode](System-Kildekode)
-- [Installasjon](System-Installasjon)
-- [CI og Testing](System-CI-og-Testing)
+- [Arkitektur](Systemarkitektur)
+- [Prosjektstruktur](Prosjektstruktur)
+- [Klassediagram](Klassediagram)
+- [Servertjenester](Servertjenester)
+- [Databasemodell](Databasemodell)
+- [Kildekode](Kildekode)
+- [Installasjon](Installasjon)
+- [CI og Testing](CI-og-Testing)
 - [Sikkerhet](Sikkerhet)
