@@ -12,7 +12,7 @@
   * [Kildekode](System-Kildekode)
   * [Installasjon](System-Installasjon)
   * [CI og Testing](System-CI-og-Testing)
-  * [Sikkerhet](System-Sikkerhet)
+  * [Sikkerhet](Sikkerhet)
   * [OWASP](OWASP)
 
 * **[Bærekraftsanalyse](Bærekraftsanalyse)**  
