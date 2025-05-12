@@ -114,13 +114,11 @@ NEXTAUTH_SECRET= Hemmelig nøkkel. En lett måte å generere en på er med med n
 
 #Apikonfigurasjon
 NEXT_PUBLIC_API_URL= Hva URLen til backend er
-NEXT_PUBLIC_USE_HTTPS= Sett til `true` om backend kjører på https.
+NEXT_PUBLIC_USE_HTTPS= Sett til `true` om backend benytter https.
 
 #Turnstile
 NEXT_PUBLIC_TURNSTILE_SITEKEY= Den offentlige sidenøkkelen generert når du setter opp turnstile 
-
 ```
-
 
 ## Frontendautentisering
 For autentisering i frontend brukes [next-auth](https://next-auth.js.org/). Når en bruker logger seg inn sender next-serveren en forespørsel til backend om token, før det genereres en sesjon. I denne sesjonen lagres tokenen fra backend, som videre sendes med i hver forespørsel. Dette betyr at alle api-kall til backenden kan både skje på klient- eller serverside, noe som videre også er viktig for lastetid og sikkerhet.
