@@ -4,5 +4,5 @@ Denne delen samler gjennomførte brukertester og modeller.
 
 ## Undersider
 
-- [Wireframe](Wireframe)
+- [Figma Prototype](Figma Prototype)
 - [Brukertest 1](Brukertest 1)
