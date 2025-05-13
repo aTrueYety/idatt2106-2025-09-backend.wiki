@@ -15,7 +15,55 @@ Prosjektet er organisert i to hoveddeler:
 
 ##  Backend (Spring Boot)
 
-todo - legg til bilde av mapper
+### Mappestruktur
+
+```
+.
+└── src
+    ├── main
+    │   ├── java
+    │   │   └── no
+    │   │       └── ntnu
+    │   │           └── idatt2106
+    │   │               └── backend
+    │   │                   ├── config
+    │   │                   ├── controller
+    │   │                   ├── exception
+    │   │                   ├── model
+    │   │                   │   ├── base
+    │   │                   │   ├── request
+    │   │                   │   ├── response
+    │   │                   │   └── update
+    │   │                   ├── repository
+    │   │                   ├── service
+    │   │                   │   └── mapper
+    │   │                   ├── util
+    │   │                   └── websocket
+    │   └── resources
+    └── tests
+```
+
+Sentrale mapper med beskrivelse av innhold:
+
+| Filsti                 | Beskrivelse                    |
+|------------------------|--------------------------------|
+| src/main               | Kildekode og ressurser         |
+| ../controller          | Controller klasser             |
+| ../service             | Service klasser                |
+| ../repository          | Repository klasser             |
+| ../model/base          | Entitetsklasser                |
+| ../model/request       | Forespørsler fra frontend      |
+| ../model/response      | Responser til frontend         |
+| ../model/update        | Forespørsler om oppdateringer  |
+| ../service/mapper      | Klasser for å lett mappe requests og update model objekter til base, og base til response |
+| ../exception           | Exception håndtering           |
+| ../config              | Konfigurasjon til backend      |
+| ../util                | Diverse hjelpefunksjoner       |
+
+### Avhengigheter
+
+Backenden bruker de følgende avhengighetene:
+- 
 
 ---
 
