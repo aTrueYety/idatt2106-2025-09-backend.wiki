@@ -60,11 +60,22 @@ Sentrale mapper med beskrivelse av innhold:
 | ../config              | Konfigurasjon til backend      |
 | ../util                | Diverse hjelpefunksjoner       |
 
+### Rammeverk
+- **[Spring Boot](https://spring.io/projects/spring-boot)**: Java-Rammeverk for utvikling av Spring-baserte applikasjoner.
+
 ### Avhengigheter
+- **[Project lombok](https://mvnrepository.com/artifact/org.projectlombok/lombok)**: Java bibilotek men annotasjoner som tillater automatisk generering av boilerplate kode som getters og setters.
+- **[Dotenv Java](https://github.com/cdimascio/dotenv-java)**: Bibliotek for å bruke miljøvariabler.
+- **[JJWT](https://github.com/jwtk/jjwt)**: Bibliotek for generering og verifisering av JSON Web Tokens.
+- **[MySQL Connector](https://dev.mysql.com/doc/connector-j/en/)**: MySQL JDBC Driver
+- **[SpringDoc](https://springdoc.org/)**: Dokumentasjon for endepunkter
+- **[H2](https://h2database.com/html/main.html)**: Testdatabase
+- **[FlyWay](https://www.red-gate.com/products/flyway/)**: Oppdatere database med migrasjoner.
 
-Backenden bruker de følgende avhengighetene:
-- 
+Alle avhengigheter i prosjekter ligger definert i [pom.xml](https://github.com/aTrueYety/idatt2106-2025-09-backend/blob/dev/pom.xml).
 
+### Byggesystem
+- **[Maven](https://maven.apache.org/)**: Bygge backend
 ---
 
 ## Frontend
