@@ -29,6 +29,10 @@ WebSocket-endepunktet `/ws` støtter JWT-beskyttet tilkobling:
 - `WebSocketAuthHandshakeInterceptor` validerer token og legger bruker-ID i konteksten.
 - Tilgang kontrolleres på server via STOMP-topic-ruting.
 
+Sekvensdiagram av ws oppkobling mot posisjonsdelingsendepunktet:
+
+![sekvensdiagram-ws-oppkobling](https://github.com/user-attachments/assets/ff6699bf-9923-4bec-bf4d-9b4cdb6ed25b)
+
 ---
 
 ## Autorisasjon og Roller
