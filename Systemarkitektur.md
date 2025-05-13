@@ -1,4 +1,4 @@
-Arkitektur
+# Arkitektur
 
 Denne siden dokumenterer den overordnede systemarkitekturen.
 
