@@ -16,5 +16,3 @@
   * [CI og Testing](CI-og-Testing)
   * [Sikkerhet](Sikkerhet)
   * [OWASP](OWASP)
-
-* **[Bærekraftsanalyse](Bærekraftsanalyse)**  
