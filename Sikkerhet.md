@@ -130,7 +130,7 @@ For autentisering i frontend brukes [next-auth](https://next-auth.js.org/). Når
 
 
 
-# OWASP Top 10 – Sikkerhet (Backend)
+# OWASP Top 10
 
 ## A01: Broken Access Control –  Kritisk.   ----todo under change
 **Status:**  Sårbar
