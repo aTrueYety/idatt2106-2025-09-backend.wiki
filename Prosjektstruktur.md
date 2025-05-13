@@ -43,6 +43,7 @@ Mappestrukturen inneholder et par sentrale mapper:
 | Filsti                 | Beskrivelse                    |
 |------------------------|--------------------------------|
 | cypress/e2e            | Ende-til-ende tester           |
+| public.                | Offentlige filer f.eks bilder  |
 | src                    | kildekode                      |
 | src/actions            | Alle API-kall                  |
 | src/app                | Sider                          |
