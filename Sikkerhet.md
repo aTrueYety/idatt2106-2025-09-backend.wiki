@@ -25,7 +25,7 @@ Token signeres med HMAC SHA-256 via `JwtService`. Tokenverifisering skjer i `Jwt
 
 WebSocket-endepunktet `/ws` støtter JWT-beskyttet tilkobling:
 
-- Token sendes som URL-parameter (`token=...`)
+- Token sendes som URL-parameter `/ws?token=<jwt>`
 - `WebSocketAuthHandshakeInterceptor` validerer token og legger bruker-ID i konteksten.
 - Tilgang kontrolleres på server via STOMP-topic-ruting.
 
