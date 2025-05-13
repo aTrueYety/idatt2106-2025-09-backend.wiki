@@ -13,7 +13,8 @@ Systemet følger en klassisk lagdelt arkitektur med følgende lag:
 Hver entitet skal kun snakke med sine respektive medlemmer av lagene over og under, med unntak av **Service** laget hvor det kan samhandles mellom entitetene.
 
 ## Diagram
-> Sett inn diagram som viser systemets komponenter og samhandling (f.eks. PlantUML eller draw.io).
+![architecture drawio](https://github.com/user-attachments/assets/e2216ec1-fc79-4d22-abc8-78ecce49a4ef)
+
 
 ## Kommunikasjon
 **REST-API** for hovedanndel av komunikasjon mellom frontend og backend. Dette er dokumentert via openAPI og Swagger UI. Når backend kjører lokalt, er Swagger tilgjengelig på: `http://localhost:8080/swagger-ui/index.html`
