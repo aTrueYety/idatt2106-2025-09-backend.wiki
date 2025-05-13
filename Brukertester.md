@@ -119,13 +119,13 @@ Denne modellen inkluderte alle av sprint 2 sine User-stories som var test verdig
 ## Spørsmål til PO
 
 - **Hva synes dere om det visuelle designet på sidene? Har dere kommentarer til farger eller forbedringer?**  
-  Greit, passende til tema. :contentReference[oaicite:2]{index=2}:contentReference[oaicite:3]{index=3}
+  Greit, passende til tema. 
 
 - **Hva synes dere om navigeringen? Er den intuitiv, og er det noe som kan forbedres?**  
-  Fungerer bra stort sett. Rask læring, fungerer godt. :contentReference[oaicite:4]{index=4}:contentReference[oaicite:5]{index=5}
+  Fungerer bra stort sett. Rask læring, fungerer godt.
 
 - **Har dere noen andre kommentarer?**  
-  Ingen ytterligere kommentarer. :contentReference[oaicite:6]{index=6}:contentReference[oaicite:7]{index=7}
+  Ingen ytterligere kommentarer.
 
 ## Konklusjon fra brukertest
 
