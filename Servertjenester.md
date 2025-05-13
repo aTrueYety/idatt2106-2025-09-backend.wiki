@@ -46,10 +46,7 @@ Systemet bruker WebSocket (STOMP med SockJS fallback) for sanntidstjenester:
 
 - JWT-token sendes som query-param: `/ws?token=<jwt>`
 - Token valideres i `WebSocketAuthHandshakeInterceptor`
-
-Sekvensdiagram av ws oppkobling mot posisjonsdelingsendepunktet:
-
-![sekvensdiagram-ws-oppkobling](https://github.com/user-attachments/assets/ff6699bf-9923-4bec-bf4d-9b4cdb6ed25b)
+- Les mer under [Sikkerhet](Sikkerhet#Autentisering-over-WebSocket)
 
 ---
 
