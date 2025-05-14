@@ -28,13 +28,6 @@ Diagramet viser en liten del av strukturen til serversiden av løsningen. Klasse
 
 For en mer oversiktlig visning av strukturen til applikasjonen se [systemarkitektur](https://github.com/aTrueYety/idatt2106-2025-09-backend/wiki/Systemarkitektur).
 
-
----
-
-##  Relasjoner
-
--todo sett in ER diagrammet
-
 ---
 
 ## Klassestruktur i kode
