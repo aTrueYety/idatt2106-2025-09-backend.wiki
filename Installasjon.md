@@ -18,16 +18,16 @@ Følgende miljøvariabler må settes i `.env` eller miljøet i backend:
 ```env
 #database
 DATABASE_URL= Database url. f.eks jdbc:mysql://192.168.0.1:3306/default
-DATABASE_USER= Databasebrukeren
-DATABASE_PASSWORD= Databasepassordet til databasebrukeren
-SPRING_DATABASE_DRIVER= Hvilken databasedriver som skal brukes (com.mysql.cj.jdbc.Driver eller org.h2.Driver)
-DATABASE_SCHEMA= Hvilken schema databasen skal bruke (default for mysql eller PUBLIC for h2)
+DATABASE_USER= Databasebrukeren.
+DATABASE_PASSWORD= Databasepassordet til databasebrukeren.
+SPRING_DATABASE_DRIVER= Hvilken databasedriver som skal brukes (com.mysql.cj.jdbc.Driver eller org.h2.Driver).
+DATABASE_SCHEMA= Hvilken schema databasen skal bruke (default for mysql eller PUBLIC for h2).
 
 #epost
-GMAIL_HOST= Epost-serveren som skal benyttes
-GMAIL_PORT= Porten epost serveren kjører på
-GMAIL_USER= Epost-brukernavn
-GMAIL_PASSWORD= Epost-passord
+GMAIL_HOST= Epost-serveren som skal benyttes.
+GMAIL_PORT= Porten epost serveren kjører på.
+GMAIL_USER= Epost-brukernavn.
+GMAIL_PASSWORD= Epost-passord.
 
 #turnstile
 TURNSTILE_SECRET_KEY= Den hemmelig nøkkelen du får når du setter opp turnstile.
@@ -80,11 +80,11 @@ NEXTAUTH_URL= URLen nettsiden er hostet på.
 NEXTAUTH_SECRET= Hemmelig nøkkel. En lett måte å generere en på er med med `npx auth secret`.
 
 #Apikonfigurasjon
-NEXT_PUBLIC_API_URL= Hva URLen til backend er
+NEXT_PUBLIC_API_URL= Hva URLen til backend er.
 NEXT_PUBLIC_USE_HTTPS= Sett til `true` om backend benytter https.
 
 #Turnstile
-NEXT_PUBLIC_TURNSTILE_SITEKEY= Den offentlige sidenøkkelen generert når du setter opp turnstile 
+NEXT_PUBLIC_TURNSTILE_SITEKEY= Den offentlige sidenøkkelen generert når du setter opp turnstile .
 ```
 
 ### Bygging og kjøring
@@ -114,7 +114,7 @@ Start prosjektet
 npm run build 
 ```
 
-Alternativt kan applikasjonen startes med `npx next start`
+Alternativt kan applikasjonen startes med `npx next start`.
 
 Frontend kjører som standard på `http://localhost:3000`, men port kan spesifiseres i en bygget applikasjon med `npx next start -p {portnummer}`.
 
