@@ -1,4 +1,4 @@
-Velkommen til vår wiki for Krisefiksere.
+Velkommen til vår wiki for Krisefikser.
 
 <img width="234" alt="Screenshot 2025-05-05 at 13 28 30" src="https://github.com/user-attachments/assets/fc8f8286-47f6-45e7-8127-6bbe3c1ac582" />
 
