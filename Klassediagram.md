@@ -15,6 +15,7 @@ Systemet er basert på lagdelt arkitektur med klasser fordelt i:
    - Ingen dto mappe i applikasjonen. Ligger under model i request, response, og update
 - `service/` – forretningslogikk
 - `controller/` – REST-endepunkter
+- `repository` - samhandling med databasen med JDBC
 - `mapper/` – konvertering mellom `model` og `dto` (ligger under service)
 
 ---
