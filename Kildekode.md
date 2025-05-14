@@ -47,7 +47,7 @@ Backenden bruker `SLF4J` for logging av hendelser. Logger er konfigurert til å 
 ## Sikkerhet
 Backend bruker JWT-token for autentisering og autorisering. Token genereres ved innlogging og kontrolleres med hver forespørsel. Spring Security håndterer sikkerhet og validering av token. JWT-token valideres i `JwtService`, med støtte for *claims* som `isAdmin` og `isSuperAdmin` for rolle håndtering.
 
-## Kodekonensjoner
+## Kodekonvensjoner
 
 - **Google Java Style Guide**
 - **Javadoc** på alle klasser og metoder.
