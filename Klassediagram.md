@@ -20,10 +20,13 @@ Systemet er basert på lagdelt arkitektur med klasser fordelt i:
 
 ## Diagram
 
-> todo - Sett inn UML-klassediagram her (eksportert fra IntelliJ, draw.io eller PlantUML).
+![klassediagram](https://github.com/user-attachments/assets/982a2dd1-55fa-4c87-8129-d0f4316c291e)
 
+Klassediagram generert med PlantUML.
 
-```
+Diagramet viser en liten del av strukturen til serversiden av løsningen. Klassediagramet tar utgangspunkt i kontroller klassen HouseholdController og viser avhengighetene dens. Diagramet viser at appliksjonen er lagdelt hvor en kontroller klasse har en avhengighet til en service klasse, som igjen har en dependency til en repository klasse. I tillegg er det kommunikasjon på tvers av service laget, og data er overført med DTOs (i models boksen).
+
+For en mer oversiktlig visning av strukturen til applikasjonen se [systemarkitektur](https://github.com/aTrueYety/idatt2106-2025-09-backend/wiki/Systemarkitektur).
 
 
 ---
@@ -31,16 +34,6 @@ Systemet er basert på lagdelt arkitektur med klasser fordelt i:
 ##  Relasjoner
 
 -todo sett in ER diagrammet
-
----
-
-## Generering av diagrammer
-
-Du kan bruke følgende verktøy for å lage klassediagrammer:
-
-- [PlantUML](https://plantuml.com/class-diagram)
-- IntelliJ IDEA (Code → Diagrams → Show Diagram)
-- draw.io eller Lucidchart
 
 ---
 
