@@ -10,8 +10,9 @@ Denne siden dokumenterer klassediagrammene for systemet, og forklarer hvordan de
 
 Systemet er basert på lagdelt arkitektur med klasser fordelt i:
 
-- `model/` – domeneobjekter (f.eks. `User`, `Item`, `Message`)
-- `dto/` – dataoverføringsobjekter (f.eks. `ItemRequest`, `UserResponse`)
+- `model/` – domeneobjekter (f.eks. `User`, `Household`, `Food`)
+- `dto/` – dataoverføringsobjekter (f.eks. `HouseholdRequest`, `UserResponse`)
+   - Ingen dto mappe i applikasjonen. Ligger under model i request, response, og update
 - `service/` – forretningslogikk
 - `controller/` – REST-endepunkter
 - `mapper/` – konvertering mellom `model` og `dto` (ligger under service)
