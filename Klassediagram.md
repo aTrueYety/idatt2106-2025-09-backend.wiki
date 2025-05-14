@@ -14,7 +14,7 @@ Systemet er basert på lagdelt arkitektur med klasser fordelt i:
 - `dto/` – dataoverføringsobjekter (f.eks. `ItemRequest`, `UserResponse`)
 - `service/` – forretningslogikk
 - `controller/` – REST-endepunkter
-- `mapper/` – konvertering mellom `model` og `dto`
+- `mapper/` – konvertering mellom `model` og `dto` (ligger under service)
 
 ---
 
