@@ -84,8 +84,8 @@ Alle eksterne forespørsler valideres eksplisitt via `Validate`-verktøysklasse:
 
 ---
 
-## Miljøvariabler og sensitiv Data
-
+## Miljøvariabler og sensitiv data
+Sensitiv data som databasepassord og hemmelige nøkler skal legges i en .env fil. Les mer om hva slags variabler som kreves for kjøring av prosjektet under [installasjon](Installasjon)
 
 ## Frontendautentisering
 For autentisering i frontend brukes [next-auth](https://next-auth.js.org/). Når en bruker logger seg inn sender next-serveren en forespørsel til backend om token, før det genereres en sesjon. I denne sesjonen lagres tokenen fra backend, som videre sendes med i hver forespørsel. Dette betyr at alle api-kall til backenden kan både skje på klient- eller serverside, noe som videre også er viktig for lastetid og sikkerhet.
