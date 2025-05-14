@@ -11,7 +11,7 @@ Prosjektet er organisert i to hoveddeler:
 - **Frontend** – React
 ---
 
-##  Backend (Spring Boot)
+##  Backend
 
 ### Mappestruktur
 
