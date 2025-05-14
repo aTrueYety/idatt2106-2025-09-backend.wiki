@@ -152,7 +152,7 @@ on:
 ## Testing
 For frontend-testing benyttes ende-til-ende (E2E) tester for intergrasjonen av brukerhistorier. Frontenden er kun presentasjonslaget i applikasjonen, og inneholder derfor nærmest ingen forretningslogikk, i tillegg til at tilstandshåntering er behandlet av eksterne biblioteker. Det er derfor mest hensiktsmessig å teste den totale brukeropplevelsen via ende-til-ende tester. 
 
-Det finnes totalt 23 cypress tester som tester 20 av 24 brukerhistorier. Tredjepartstjenester som epostintegrasjon eller turnstile (reCAPTCHA) testes ikke.
+Det finnes totalt 23 cypress tester som tester 20 av 23 brukerhistorier. Tredjepartstjenester som epostintegrasjon eller turnstile (reCAPTCHA) testes ikke.
 
 I tillegg ble det regelmessig kjørt [brukertester](Brukertester-Modeller).
 
