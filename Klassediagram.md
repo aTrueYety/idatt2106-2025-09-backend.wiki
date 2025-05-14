@@ -26,6 +26,6 @@ Systemet er basert på lagdelt arkitektur med klasser fordelt i:
 
 Klassediagram generert med PlantUML.
 
-Diagramet viser en liten del av strukturen til serversiden av løsningen. Klassediagramet tar utgangspunkt i kontroller klassen HouseholdController og viser avhengighetene dens. Diagramet viser at appliksjonen er lagdelt hvor en kontroller klasse har en avhengighet til en service klasse, som igjen har en dependency til en repository klasse. I tillegg er det kommunikasjon på tvers av service laget, og data er overført med DTOs (i models boksen).
+Diagramet viser en liten del av strukturen til serversiden av løsningen. Klassediagramet tar utgangspunkt i kontroller klassen HouseholdController og viser avhengighetene dens. Diagramet viser at appliksjonen er lagdelt hvor en kontroller klasse har en avhengighet til en service klasse, som igjen har en dependency til en repository klasse. I tillegg er det kommunikasjon på tvers av service laget, og data er overført med DTOs.
 
 For en mer oversiktlig visning av strukturen til applikasjonen se [systemarkitektur](https://github.com/aTrueYety/idatt2106-2025-09-backend/wiki/Systemarkitektur).
