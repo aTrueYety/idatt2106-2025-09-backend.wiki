@@ -50,9 +50,9 @@ Sentrale mapper med beskrivelse av innhold:
 | ../service             | Service klasser                |
 | ../repository          | Repository klasser             |
 | ../model/base          | Entitetsklasser                |
-| ../model/request       | Forespørsler fra frontend      |
-| ../model/response      | Responser til frontend         |
-| ../model/update        | Forespørsler om oppdateringer  |
+| ../model/request       | Forespørsler fra frontend (DTO) |
+| ../model/response      | Responser til frontend (DTO)   |
+| ../model/update        | Forespørsler om oppdateringer (DTO) |
 | ../service/mapper      | Klasser for å lett mappe requests og update model objekter til base, og base til response |
 | ../exception           | Exception håndtering           |
 | ../config              | Konfigurasjon til backend      |
