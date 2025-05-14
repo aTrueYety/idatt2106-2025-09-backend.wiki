@@ -8,9 +8,7 @@ Denne siden gir en strukturert oversikt over mappestruktur, viktige filer og org
 
 Prosjektet er organisert i to hoveddeler:
 - **Backend** – Java 21, Spring Boot 3, JDBC, Flyway, REST
-- **Frontend** – React - tbd
-- **Dokumentasjon og testing** er integrert i egne mapper
-
+- **Frontend** – React
 ---
 
 ##  Backend (Spring Boot)
