@@ -90,7 +90,7 @@ Denne modellen inkluderte alle av sprint 2 sine User-stories som var test verdig
 | Har dere noen andre kommentarer?                                                           | Gjør detaljert beredskapsgrad mer tilgjengelig.                                                       |
 
 
-# Brukertest 08.05.2025
+# Brukertest 3 08.05.2025
 
 > Det er viktig å påpeke at PO ikke har sett produktet siden test av wireframes.
 
